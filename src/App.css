@@ -1,0 +1,264 @@
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+  padding: 72px 0 32px;
+}
+
+.page-header {
+  max-width: 650px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.eyebrow,
+.card-label {
+  margin: 0;
+  color: #788273;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.page-header h1 {
+  margin: 10px 0 12px;
+  color: #26352c;
+  font-family: var(--heading);
+  font-size: clamp(2.8rem, 8vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+
+.page-description {
+  color: #6e786f;
+  font-size: 1rem;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.tool-card {
+  min-width: 0;
+  padding: 30px;
+  border: 1px solid #e4e9e1;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(38 53 44 / 5%);
+}
+
+.counter-card {
+  background: linear-gradient(145deg, #fff 45%, #f5f8f2);
+}
+
+.random-card {
+  background: linear-gradient(145deg, #fff 45%, #f3f6f9);
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 13px;
+  background: #e9f0e5;
+  color: #4b674a;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.random-card .card-icon {
+  background: #e8eef5;
+  color: #4c6782;
+}
+
+.card-heading h2 {
+  margin: 3px 0 0;
+  color: #26352c;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.card-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+}
+
+.counter-display,
+.random-display {
+  display: grid;
+  min-height: 130px;
+  place-items: center;
+  margin-top: 20px;
+  border: 1px solid #e9eee6;
+  border-radius: 15px;
+  background: rgb(255 255 255 / 75%);
+  color: #26352c;
+  font-family: var(--mono);
+  font-size: 4.5rem;
+  font-weight: 600;
+  letter-spacing: -0.08em;
+  line-height: 1;
+}
+
+.random-display {
+  color: #365a78;
+}
+
+.empty-state {
+  padding: 0 12px;
+  color: #929b9f;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.status-message,
+.range-hint {
+  min-height: 22px;
+  margin: 10px 0 18px;
+  color: #b45545;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.status-message:not(.is-visible) {
+  color: transparent;
+}
+
+.range-hint {
+  color: #7d8b96;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 0.8fr;
+  gap: 9px;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button:focus-visible {
+  outline: 3px solid #b7cba9;
+  outline-offset: 3px;
+}
+
+.button-primary {
+  background: #355b42;
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #294a35;
+}
+
+.button-secondary,
+.button-reset {
+  border-color: #e1e8dc;
+  background: #fff;
+  color: #455446;
+}
+
+.button-secondary:hover,
+.button-reset:hover {
+  border-color: #bdcdb5;
+  background: #f8faf6;
+}
+
+.generate-button {
+  width: 100%;
+}
+
+.generate-button span {
+  font-size: 1.1rem;
+}
+
+.page-footer {
+  margin-top: 42px;
+  color: #879087;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.page-footer code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #edf1e9;
+  color: #4b674a;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 700px) {
+  .app {
+    width: min(100% - 32px, 480px);
+    padding-top: 48px;
+  }
+
+  .page-header {
+    margin-bottom: 32px;
+  }
+
+  .tools {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .tool-card {
+    padding: 24px;
+  }
+
+  .page-footer {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 380px) {
+  .tool-card {
+    padding: 20px 16px;
+  }
+
+  .button-row {
+    gap: 6px;
+  }
+
+  .button {
+    padding: 0 8px;
+    font-size: 0.78rem;
+  }
+}
